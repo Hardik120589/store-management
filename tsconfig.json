@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "jsx":"react-native",
+    "paths": {
+      "@/*": [
+        "app/*"
+      ]
+    },
+    "jsx": "react-native",
+  },
+  "extends": "expo/tsconfig.base"
+}
