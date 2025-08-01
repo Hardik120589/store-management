@@ -2,6 +2,9 @@
 
 A modern React Native application built with Expo, featuring authentication, store management, and appointment scheduling capabilities.
 
+## Demo
+https://github.com/user-attachments/assets/5797077b-b2d4-46ee-a477-dd46a447227e
+
 ## 🏗️ Architecture Overview
 
 This application follows a modular architecture pattern with:
@@ -159,3 +162,6 @@ app/
 - Theme switching is handled automatically based on system preferences
 - Storage utilities use MMKV for better performance than AsyncStorage
 - Navigation state is automatically persisted across app restarts
+
+
+
